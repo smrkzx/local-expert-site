@@ -1,0 +1,55 @@
+3D MODEL CREDITS — Local Expert, Koh Phangan
+
+Every downloaded model was reduced in polygon count and texture size for the web
+(tools/blender/import_polyhaven.py), and some were resized, turned or cut out of a larger set.
+
+== Sketchfab — Creative Commons Attribution (CC BY 4.0) ==
+https://creativecommons.org/licenses/by/4.0/
+
+Coconut palm (garden item, and the palms around the site)
+  "Coconut Palm" by evolveduk — https://sketchfab.com/3d-models/coconut-palm-26e787f2ff2e4c0fb004c3b0210805a3
+Banana plant
+  "Banana Plant" by evolveduk — https://sketchfab.com/3d-models/banana-plant-85695b82c7ba4b3497a663616cc3bf25
+Frangipani tree
+  "Realistic HD Frangipani tree (37/50)" by PlantCatalog — https://sketchfab.com/3d-models/realistic-hd-frangipani-tree-3750-ebf5a55ab24e4b9eb3156d37a2ec8aa1
+Young palm, Monstera bush, Large fern
+  "Tropical Plants Pack M02P" by MozzarellaARC — https://sketchfab.com/3d-models/none-2f093afb792742438f0f7ba7eaab90f0
+Monstera on a stand
+  "Monstera Deliciosa Potted Mid-Century plant" by Giora — https://sketchfab.com/3d-models/none-1ab9bf841df04c07b1819be596327629
+Sofa
+  "Modern Sofa" by 3dimentionalben — https://sketchfab.com/3d-models/modern-sofa-ac92f6e97eaa43c4ad6cb8f7c65ac43f
+Corner sofa
+  "Modern Sofa and Coffee Table" by Vladislav — https://sketchfab.com/3d-models/none-aefaed1f8eaa42c6814c7f36324929eb
+Double bed
+  "Soho bed - 3D Model" by BertO — https://sketchfab.com/3d-models/soho-bed-3d-model-97e361e8beda4112ac5b1b5bcd388cdf
+Wardrobe
+  "Modern Wooden Wardrobe" by M4nT1Core — https://sketchfab.com/3d-models/none-aff452c30e724283ae2c4f17297e0ef7
+Dining table and six chairs
+  "Wooden Dining Table and Chairs Set" by Karan.swami — https://sketchfab.com/3d-models/none-d2058fb6a8d6485eb4caf67c067d6b4d
+Sun lounger
+  "teak sun lounger" by nonsenseblve — https://sketchfab.com/3d-models/teak-sun-lounger-a150189e9a92485897ed2dcfc1856c17
+Cantilever parasol
+  "Floating Parasol Sunshade Patio Umbrella" by k3v1nc0 — https://sketchfab.com/3d-models/none-280a65bca20b425e96617b0dd78cce21
+Outdoor lounge set
+  "Lounge Set" by Que3D — https://sketchfab.com/3d-models/none-6a6c0f882e0e444c9d95dee1b0cadda1
+
+== Poly Haven — CC0 (free for any use, credit not required) ==
+https://polyhaven.com/license
+
+armchair        https://polyhaven.com/a/modern_arm_chair_01
+lounge-chair    https://polyhaven.com/a/mid_century_lounge_chair
+coffee-table    https://polyhaven.com/a/modern_coffee_table_01
+sideboard       https://polyhaven.com/a/modern_wooden_cabinet
+side-table      https://polyhaven.com/a/side_table_01
+plant-pot       https://polyhaven.com/a/potted_plant_02
+tall-plant      https://polyhaven.com/a/potted_plant_01
+succulent       https://polyhaven.com/a/potted_plant_04
+money-tree      https://polyhaven.com/a/pachira_aquatica_01
+calathea        https://polyhaven.com/a/calathea_orbifolia_01
+fern            https://polyhaven.com/a/fern_02
+aloe-tree       https://polyhaven.com/a/quiver_tree_02
+garden shrubs   pachira_aquatica_01, calathea_orbifolia_01, fern_02 and anthurium_botany_01
+planter-box     https://polyhaven.com/a/planter_box_01
+outdoor-set     https://polyhaven.com/a/outdoor_table_chair_set_01
+
+Surface and sky photographs: see /textures/CREDITS.txt

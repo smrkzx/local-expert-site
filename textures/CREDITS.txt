@@ -1,0 +1,12 @@
+Surface photographs and the sky are from Poly Haven, licence CC0 (free for any use, credit not required).
+https://polyhaven.com/license
+
+grass       https://polyhaven.com/a/leafy_grass            (made grey and evened out; the site supplies the green)
+asphalt     https://polyhaven.com/a/asphalt_02             (evened out, contrast softened)
+plaster     https://polyhaven.com/a/white_plaster_02       (evened out, contrast softened)
+planks      https://polyhaven.com/a/wood_floor
+tiles       https://polyhaven.com/a/floor_tiles_06
+roofTiles   https://polyhaven.com/a/clay_roof_tiles_02
+sky.jpg     https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky
+
+Reduced to 1024 px colour, 512 px detail maps and a 4096 px sky for the web.

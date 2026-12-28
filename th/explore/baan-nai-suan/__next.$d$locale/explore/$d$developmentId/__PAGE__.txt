@@ -3,12 +3,12 @@
 5:I[39756,["$4"],"default"]
 6:I[37457,["$4"],"default"]
 d:"/local-expert-site/_next/static/chunks/0zp4z51kfiix_.js"
-e:"/local-expert-site/_next/static/chunks/300ms66-5t5d1.js"
-f:"/local-expert-site/_next/static/chunks/0fisqv2n1015l.js"
+e:"/local-expert-site/_next/static/chunks/0ghpafkm3ipm4.js"
+f:"/local-expert-site/_next/static/chunks/1v5d9m9vqnv4_.js"
 10:"/local-expert-site/_next/static/chunks/185x6iyz_wll5.js"
 11:"/local-expert-site/_next/static/chunks/14346f3-nuq41.js"
-12:"/local-expert-site/_next/static/chunks/23m_8beg0tun9.js"
-13:"/local-expert-site/_next/static/chunks/3fo3aaf1s9dpz.js"
+12:"/local-expert-site/_next/static/chunks/2edx3rx4p1ynu.js"
+13:"/local-expert-site/_next/static/chunks/0t2mp5_gkuxx0.js"
 14:I[9279,["$d","$e","$f","$10","$11","$12","$13"],"default"]
 1d:"ViewportBoundary"
 1e:I[97367,["$4"],"$1d"]
@@ -22,14 +22,14 @@ c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$",
 a:[["children",{"s":{"n":"developmentId","t":"d","k":"baan-nai-suan","s":[]},"h":131168,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
 2:[["children",{"s":"explore","h":262208,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
 1:[["children",{"s":{"n":"locale","t":"d","k":"th","s":[]},"h":393264,"c":"$Q2"}]]
-0:{"t":{"t":{"s":"","h":262224,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L1e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#202C25"}]]}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$21",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Local Expert — Koh Phangan"}],["$","meta","1",{"name":"description","content":"Find your land. Design your future."}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@22","v":null,"s":"$9"}},"u":"$@23","b":"ERI5c_V3uRazWn6HvxIav"}
+0:{"t":{"t":{"s":"","h":262224,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L1e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#202C25"}]]}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$21",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Local Expert — Koh Phangan"}],["$","meta","1",{"name":"description","content":"Find your land. Design your future."}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@22","v":null,"s":"$9"}},"u":"$@23","b":"4jrfPQW8Y0CVrnVgjGMU9"}
 24:I[97367,["$4"],"OutletBoundary"]
-15:["$","script","script-0",{"src":"/local-expert-site/_next/static/chunks/300ms66-5t5d1.js","async":true}]
-16:["$","script","script-1",{"src":"/local-expert-site/_next/static/chunks/0fisqv2n1015l.js","async":true}]
+15:["$","script","script-0",{"src":"/local-expert-site/_next/static/chunks/0ghpafkm3ipm4.js","async":true}]
+16:["$","script","script-1",{"src":"/local-expert-site/_next/static/chunks/1v5d9m9vqnv4_.js","async":true}]
 17:["$","script","script-2",{"src":"/local-expert-site/_next/static/chunks/185x6iyz_wll5.js","async":true}]
 18:["$","script","script-3",{"src":"/local-expert-site/_next/static/chunks/14346f3-nuq41.js","async":true}]
-19:["$","script","script-4",{"src":"/local-expert-site/_next/static/chunks/23m_8beg0tun9.js","async":true}]
-1a:["$","script","script-5",{"src":"/local-expert-site/_next/static/chunks/3fo3aaf1s9dpz.js","async":true}]
+19:["$","script","script-4",{"src":"/local-expert-site/_next/static/chunks/2edx3rx4p1ynu.js","async":true}]
+1a:["$","script","script-5",{"src":"/local-expert-site/_next/static/chunks/0t2mp5_gkuxx0.js","async":true}]
 1b:["$","$L24",null,{"children":["$","$21",null,{"name":"Next.MetadataOutlet","children":"$@25"}]}]
 23:true
 9:300
