@@ -1,4 +1,4 @@
-Surface photographs and the sky are from Poly Haven, licence CC0 (free for any use, credit not required).
+Surface photographs and sky.jpg are from Poly Haven, licence CC0 (free for any use, credit not required).
 https://polyhaven.com/license
 
 grass       https://polyhaven.com/a/leafy_grass            (made grey and evened out; the site supplies the green)
@@ -7,6 +7,14 @@ plaster     https://polyhaven.com/a/white_plaster_02       (evened out, contrast
 planks      https://polyhaven.com/a/wood_floor
 tiles       https://polyhaven.com/a/floor_tiles_06
 roofTiles   https://polyhaven.com/a/clay_roof_tiles_02
+rock        https://polyhaven.com/a/rock_face_03            (made grey and evened out; the site supplies the colour)
+gravel      https://polyhaven.com/a/gravel_embedded_concrete (evened out)
+stonewall   https://polyhaven.com/a/rustic_stone_wall_02    (evened out)
+timber      https://polyhaven.com/a/oak_veneer_01           (evened out, contrast raised; the site supplies the colour)
+concrete    https://polyhaven.com/a/concrete_floor_worn_001 (made grey and evened out)
 sky.jpg     https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky
 
-Reduced to 1024 px colour, 512 px detail maps and a 4096 px sky for the web.
+Reduced to 1024 px colour, 512 px detail maps and a 4096 px sky for the web. sky.jpg is no longer shown; the site computes its sky.
+
+trees.webp  our own pictures of trees for the distant hills (tools/blender/build_scenery.py). Two of the eight show
+            the coconut palm and banana plant by evolveduk, credited in /models/CREDITS.txt (CC BY 4.0).
