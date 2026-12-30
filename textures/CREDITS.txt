@@ -14,6 +14,17 @@ timber      https://polyhaven.com/a/oak_veneer_01           (evened out, contras
 concrete    https://polyhaven.com/a/concrete_floor_worn_001 (made grey and evened out)
 sky.jpg     https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky
 
+finishes/   Wall and floor finishes. From each photograph only the light and dark was kept (tools/finishes/masks.mjs); the
+            site supplies the colours, and lays the boards, tiles and stones itself.
+  wood        https://polyhaven.com/a/oak_veneer_01
+  marble      https://ambientcg.com/a/Marble016               (ambientCG, CC0)
+  travertine  https://ambientcg.com/a/Travertine009           (ambientCG, CC0)
+  cement      https://ambientcg.com/a/Concrete034             (ambientCG, CC0)
+  sawn        https://ambientcg.com/a/Wood049                 (ambientCG, CC0)
+  rock        https://polyhaven.com/a/rock_face_03
+  plaster     https://polyhaven.com/a/white_plaster_02
+  swatches    our own pictures of the finishes (tools/finishes/swatches.mjs)
+
 Reduced to 1024 px colour, 512 px detail maps and a 4096 px sky for the web. sky.jpg is no longer shown; the site computes its sky.
 
 trees.webp  our own pictures of the site's tree models, from the side and from above (tools/save_trees.mjs). One of

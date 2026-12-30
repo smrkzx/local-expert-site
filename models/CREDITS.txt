@@ -34,6 +34,22 @@ Cantilever parasol
   "Floating Parasol Sunshade Patio Umbrella" by k3v1nc0 — https://sketchfab.com/3d-models/none-280a65bca20b425e96617b0dd78cce21
 Outdoor lounge set
   "Lounge Set" by Que3D — https://sketchfab.com/3d-models/none-6a6c0f882e0e444c9d95dee1b0cadda1
+Animals (folder "animals"): given their real size and one matt material, long animations cut into short loops, strides
+laid out anew, the horse's legs made slimmer, and clips for grazing, sitting, sniffing, running, resting and the like added
+(tools/blender/build_animals.py).
+Dog
+  "Dingo Walk Final" by BeThere — https://sketchfab.com/3d-models/none-c84f409d36be4523a1fbf06a2f35c960
+Cat
+  "cat Walk" by Erina eka syaharani — https://sketchfab.com/3d-models/none-fc6e597a81ce4dc291dcca6a9e6888ba
+Hens and rooster
+  "Chicken" by MAXDESIGN-3D — https://sketchfab.com/3d-models/none-4ab19d3a675343959815ae770f8b178e
+Horses
+  "Horse Rigged(Game Ready)" by abhayexe — https://sketchfab.com/3d-models/none-bc64f4ff7966474ca9bacd42fa73a754
+Crows
+  "Crow" by Alexei Ostapenko — https://sketchfab.com/3d-models/none-d5a9b0df4da3493688b63ce42c8a83e2
+Doves and the white birds in the sky
+  "Mourning Dove" by osuecampus — https://sketchfab.com/3d-models/none-8ef704c7846d4782b76efd2a955d5b4e
+  "Mourning Dove - in Flight" by osuecampus — https://sketchfab.com/3d-models/none-37f9b2cc8b174fc3a2d8ba9f5b467b1a
 
 == Poly Haven — CC0 (free for any use, credit not required) ==
 https://polyhaven.com/license
@@ -65,6 +81,9 @@ luxury-residence  our own model (projects/project-001-luxury-residence). Surface
 
 villa-a, villa-b, the scenery trees (outdoor/scenery-trees), sala, deck, hedge, flower bed, rug, kitchen counter and
 island, bedside table, vanity, toilet, shower, TV unit, desk, bookshelf, floor lamp and single bed.
+courtyard-house and courtyard-tropical with both roofs, and the tropical furniture: linen sofa, rattan armchair, travertine table, jute rug,
+rattan lamp, bird of paradise, clay jar, cane bench, teak dining set, oak and cane kitchen, island, beds, bedside table,
+wardrobe, vanities and TV unit, teak lounge set and canvas parasol.
 
 Waterfall, fire bowl, garden lantern, rain tree and granite boulders: made by code in the browser, without model files.
 
