@@ -16,5 +16,5 @@ sky.jpg     https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky
 
 Reduced to 1024 px colour, 512 px detail maps and a 4096 px sky for the web. sky.jpg is no longer shown; the site computes its sky.
 
-trees.webp  our own pictures of trees for the distant hills (tools/blender/build_scenery.py). Two of the eight show
-            the coconut palm and banana plant by evolveduk, credited in /models/CREDITS.txt (CC BY 4.0).
+trees.webp  our own pictures of the site's tree models, from the side and from above (tools/save_trees.mjs). One of
+            the eight shows the coconut palm by evolveduk, credited in /models/CREDITS.txt (CC BY 4.0).

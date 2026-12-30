@@ -50,6 +50,9 @@ money-tree      https://polyhaven.com/a/pachira_aquatica_01
 calathea        https://polyhaven.com/a/calathea_orbifolia_01
 fern            https://polyhaven.com/a/fern_02
 aloe-tree       https://polyhaven.com/a/quiver_tree_02
+periwinkle      https://polyhaven.com/a/periwinkle_plant        (yellow leaves made green, a bed of soil added)
+mossy-rocks     https://polyhaven.com/a/rock_moss_set_01
+elephant        https://polyhaven.com/a/carved_wooden_elephant
 garden shrubs   pachira_aquatica_01, calathea_orbifolia_01, fern_02 and anthurium_botany_01
 planter-box     https://polyhaven.com/a/planter_box_01
 outdoor-set     https://polyhaven.com/a/outdoor_table_chair_set_01
@@ -62,5 +65,23 @@ luxury-residence  our own model (projects/project-001-luxury-residence). Surface
 
 villa-a, villa-b, the scenery trees (outdoor/scenery-trees), sala, deck, hedge, flower bed, rug, kitchen counter and
 island, bedside table, vanity, toilet, shower, TV unit, desk, bookshelf, floor lamp and single bed.
+
+Waterfall, fire bowl, garden lantern, rain tree and granite boulders: made by code in the browser, without model files.
+
+== The land around Baan Nai Suan — open map data ==
+
+Roads, coast and woods
+  © OpenStreetMap contributors — https://www.openstreetmap.org/copyright
+  Open Database License (ODbL) 1.0 — https://opendatacommons.org/licenses/odbl/1-0/
+House outlines
+  Global ML Building Footprints by Microsoft — https://github.com/microsoft/GlobalMLBuildingFootprints
+  Open Database License (ODbL) 1.0
+Heights
+  Terrain Tiles on AWS — https://registry.opendata.aws/terrain-tiles/
+  Here SRTM, courtesy of the U.S. Geological Survey
+
+The extract this site draws (converted to metres from the land, houses simplified to boxes) is offered under the ODbL 1.0
+as well; it is contained in the site's own script files. House heights, roofs and colours and single trees are stand-ins
+and not part of the map data.
 
 Surface and sky photographs: see /textures/CREDITS.txt
