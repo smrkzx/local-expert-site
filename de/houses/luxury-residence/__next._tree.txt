@@ -1,4 +1,5 @@
-:HL["/local-expert-site/_next/static/chunks/2-djaoug4y8zu.css","style"]
+:HL["/local-expert-site/_next/static/chunks/14oiyi85hllsi.css","style"]
+:HL["/local-expert-site/_next/static/chunks/1xikzgtxpmybe.css","style"]
 :HL["/local-expert-site/_next/static/media/4032351b19cb998e.p.19g-lkcx7iw64.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/local-expert-site/_next/static/media/63422f770a947d45.p.0b-mzikr8-ae0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/local-expert-site/_next/static/media/9e6813202f725814.p.2qijkc4_gtkq0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -7,4 +8,4 @@
 3:[["children",{"s":{"n":"id","t":"d","k":"luxury-residence","s":[]},"h":131168,"c":"$Q4"}]]
 2:[["children",{"s":"houses","h":262240,"c":"$Q3"}]]
 1:[["children",{"s":{"n":"locale","t":"d","k":"de","s":[]},"h":393328,"c":"$Q2"}]]
-0:{"b":"0zFToQSn0GvXsuwhSi3Yz","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"pNyuwwKCvord030vFqrUn","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}

@@ -8,7 +8,7 @@ of the frangipani, young palm, monstera bush and large fern, the hidden backgrou
 == Sketchfab — Creative Commons Attribution (CC BY 4.0) ==
 https://creativecommons.org/licenses/by/4.0/
 
-Coconut palm (garden item, and the palms around the site)
+Coconut palm (in the pictures of the houses)
   "Coconut Palm" by evolveduk — https://sketchfab.com/3d-models/coconut-palm-26e787f2ff2e4c0fb004c3b0210805a3
 Banana plant
   "Banana Plant" by evolveduk — https://sketchfab.com/3d-models/banana-plant-85695b82c7ba4b3497a663616cc3bf25
@@ -45,7 +45,7 @@ Hens and rooster
   "Chicken" by MAXDESIGN-3D — https://sketchfab.com/3d-models/none-4ab19d3a675343959815ae770f8b178e
 Horses
   "Horse Rigged(Game Ready)" by abhayexe — https://sketchfab.com/3d-models/none-bc64f4ff7966474ca9bacd42fa73a754
-Crows
+Parrots (reshaped and repainted by us, tools/blender/parrot.py: head, beak, tail and colours are ours)
   "Crow" by Alexei Ostapenko — https://sketchfab.com/3d-models/none-d5a9b0df4da3493688b63ce42c8a83e2
 Doves and the white birds in the sky
   "Mourning Dove" by osuecampus — https://sketchfab.com/3d-models/none-8ef704c7846d4782b76efd2a955d5b4e
@@ -79,7 +79,8 @@ luxury-residence  our own model (projects/project-001-luxury-residence). Surface
 
 == Our own models, built by script (tools/blender) ==
 
-villa-a, villa-b, the scenery trees (outdoor/scenery-trees), sala, deck, hedge, flower bed, rug, kitchen counter and
+villa-a, villa-b, pool-villa with its furniture, the coconut palm (outdoor/palm) and the trees around the land (outdoor/scenery-trees,
+tools/blender/build_trees.py), the small things beside the neighbours' houses (outdoor/neighbours), the sauna, sala, deck, hedge, flower bed, rug, kitchen counter and
 island, bedside table, vanity, toilet, shower, TV unit, desk, bookshelf, floor lamp and single bed.
 courtyard-house and courtyard-tropical with both roofs, and the tropical furniture: linen sofa, rattan armchair, travertine table, jute rug,
 rattan lamp, bird of paradise, clay jar, cane bench, teak dining set, oak and cane kitchen, island, beds, bedside table,
@@ -93,14 +94,16 @@ Roads, coast and woods
   © OpenStreetMap contributors — https://www.openstreetmap.org/copyright
   Open Database License (ODbL) 1.0 — https://opendatacommons.org/licenses/odbl/1-0/
 House outlines
-  Global ML Building Footprints by Microsoft — https://github.com/microsoft/GlobalMLBuildingFootprints
+  Overture Maps Foundation, buildings, release 2026-12-16 — https://overturemaps.org , https://docs.overturemaps.org/attribution/
+  It brings together: © OpenStreetMap contributors (ODbL 1.0), Google Open Buildings (https://sites.research.google/open-buildings/,
+  used here under the ODbL 1.0) and Global ML Building Footprints by Microsoft (https://github.com/microsoft/GlobalMLBuildingFootprints, ODbL 1.0)
   Open Database License (ODbL) 1.0
 Heights
   Terrain Tiles on AWS — https://registry.opendata.aws/terrain-tiles/
   Here SRTM, courtesy of the U.S. Geological Survey
 
-The extract this site draws (converted to metres from the land, houses simplified to boxes) is offered under the ODbL 1.0
-as well; it is contained in the site's own script files. House heights, roofs and colours and single trees are stand-ins
+The extract this site draws (converted to metres from the land, houses simplified to rectangles) is offered under the ODbL 1.0
+as well; it is contained in the site's own script files. House heights, storeys, roofs, windows and colours and single trees are our guess
 and not part of the map data.
 
 Surface and sky photographs: see /textures/CREDITS.txt

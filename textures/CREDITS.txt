@@ -27,5 +27,7 @@ finishes/   Wall and floor finishes. From each photograph only the light and dar
 
 Reduced to 1024 px colour, 512 px detail maps and a 4096 px sky for the web. sky.jpg is no longer shown; the site computes its sky.
 
-trees.webp  our own pictures of the site's tree models, from the side and from above (tools/save_trees.mjs). One of
-            the eight shows the coconut palm by evolveduk, credited in /models/CREDITS.txt (CC BY 4.0).
+trees.webp  our own pictures of the site's own tree models, from the side and from above (tools/save_trees.mjs).
+soil/       the cut earth below a lifted plot: our own (tools/blender/build_soil.py)
+houses/     walls and roofs of the houses around the land: our own (tools/blender/build_facades.py). They show how such houses
+            look on the island, not what the real ones look like.
