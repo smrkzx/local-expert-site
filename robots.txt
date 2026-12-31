@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+Disallow: /*/explore/sample-hillside
+
+Sitemap: https://smrkzx.github.io/local-expert-site/sitemap.xml
